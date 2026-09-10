@@ -45,14 +45,12 @@ body {
     border-bottom: 1px solid rgba(255,255,255,0.1);
 }
 
-.logo{
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    min-width: 180px;
+.logo {
+    position: relative;
+    display: inline-block;
 }
 
-.logo img{
+.logo img {
     height: 200px;
     width: auto;
     object-fit: contain;
@@ -680,11 +678,11 @@ section {
 
     .header {
         padding: 0 5%;
-        height: 60px;   /* mobile navbar height */
+        height: 55px;   /* mobile navbar height */
     }
 
      .logo img {
-        max-height: 80px; /* mobile par logo chhota karo */
+        max-height: 200px; /* mobile par logo chhota karo */
     }
 
     .navbar {
@@ -768,7 +766,7 @@ section {
     
     .btn { padding: 1rem 2rem; }
      .logo img {
-        max-height: 40px; /* aur chhota logo */
+        max-height: 80px; 
     }
 }
 
